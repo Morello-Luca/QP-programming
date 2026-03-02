@@ -1,0 +1,14 @@
+<launch>
+    <arg name="rate" default="1000" /> 
+
+    <node pkg="trajectory_generator" type="trajectory_node.py" name="trajectory_generator" output="screen">
+        <param name="rate" value="$(arg rate)" />
+        
+        <!-- INPUT: Il nodo Python si sottoscrive direttamente alle Franka States (Matrice O_T_EE) -->
+        <!-- Nota: Il codice Python fa già subscribe a questo topic, il remap serve solo se il nome cambia -->
+        
+        <!-- OUTPUT: Pubblica il messaggio custom CartesianState (Posa+Vel+Acc) -->
+        <!-- Il controller C++ deve essere configurato per ascoltare qui -->
+        <remap from="desired_state" to="/desired_state" />
+    </node>
+</launch>
