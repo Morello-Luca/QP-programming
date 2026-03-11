@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "trajectory_generator__py",
+		"source" : "/home/luca/QP-RL_ws/build/trajectory_generator/trajectory_generator__py"
+	}
+}

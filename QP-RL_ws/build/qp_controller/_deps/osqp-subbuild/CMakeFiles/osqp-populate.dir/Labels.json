@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/CMakeFiles/osqp-populate"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/CMakeFiles/osqp-populate.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/CMakeFiles/osqp-populate-complete.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/osqp-populate-prefix/src/osqp-populate-stamp/osqp-populate-build.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/osqp-populate-prefix/src/osqp-populate-stamp/osqp-populate-configure.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/osqp-populate-prefix/src/osqp-populate-stamp/osqp-populate-download.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/osqp-populate-prefix/src/osqp-populate-stamp/osqp-populate-install.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/osqp-populate-prefix/src/osqp-populate-stamp/osqp-populate-mkdir.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/osqp-populate-prefix/src/osqp-populate-stamp/osqp-populate-patch.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/osqp-populate-prefix/src/osqp-populate-stamp/osqp-populate-test.rule"
+		},
+		{
+			"file" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-subbuild/osqp-populate-prefix/src/osqp-populate-stamp/osqp-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"osqp-populate"
+		],
+		"name" : "osqp-populate"
+	}
+}

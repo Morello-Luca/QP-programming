@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from trajectory_generator/msg/CartesianState.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Accel.idl"
+#include "geometry_msgs/msg/Pose.idl"
+#include "geometry_msgs/msg/Twist.idl"
+#include "std_msgs/msg/Header.idl"
+
+module trajectory_generator {
+  module msg {
+    struct CartesianState {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "Posizione e Orientamento")
+      geometry_msgs::msg::Pose pose;
+
+      @verbatim (language="comment", text=
+        "Velocità Lineare e Angolare")
+      geometry_msgs::msg::Twist velocity;
+
+      @verbatim (language="comment", text=
+        "Accelerazione Lineare e Angolare")
+      geometry_msgs::msg::Accel acceleration;
+    };
+  };
+};

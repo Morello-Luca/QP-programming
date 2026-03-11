@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-6a66b2eb6636f611d04a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "trajectory_generator__py",
+					"jsonFile" : "directory-trajectory_generator__py-ab785968e1bb47cc8072.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/luca/QP-RL_ws/build/trajectory_generator/trajectory_generator__py",
+					"targetIndexes" : 
+					[
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "trajectory_generator",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_trajectory_generator_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_trajectory_generator_egg-01bbf50c1feb305b6513.json",
+					"name" : "ament_cmake_python_build_trajectory_generator_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_trajectory_generator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_trajectory_generator-a812c6c88c5c93803601.json",
+					"name" : "ament_cmake_python_copy_trajectory_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "traj_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-traj_node-31c93867c8b1509f810a.json",
+					"name" : "traj_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator-edcaf5ffb9340bc6ac01.json",
+					"name" : "trajectory_generator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__cpp-54e864cbdc3ccc3e8dae.json",
+					"name" : "trajectory_generator__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "trajectory_generator__py::@65e5aeab61076f52e625",
+					"jsonFile" : "target-trajectory_generator__py-1d4259fe3bf649397e81.json",
+					"name" : "trajectory_generator__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_generator_c-0cb8ea6114132b774954.json",
+					"name" : "trajectory_generator__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_generator_py-4e3da88dc10ccbe69e26.json",
+					"name" : "trajectory_generator__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_c-524810d71ad2d572d50a.json",
+					"name" : "trajectory_generator__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_c__pyext-96967b1601ce83b07ac6.json",
+					"name" : "trajectory_generator__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_cpp-ca0ecb3b151143f4d5f2.json",
+					"name" : "trajectory_generator__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_fastrtps_c-1bf31cb4c1163a7a31d0.json",
+					"name" : "trajectory_generator__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_fastrtps_c__pyext-49feb74eddb4fbe74f0b.json",
+					"name" : "trajectory_generator__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_fastrtps_cpp-87a0ca190e14d8b67ee0.json",
+					"name" : "trajectory_generator__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_introspection_c-068680310ff45121c268.json",
+					"name" : "trajectory_generator__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_introspection_c__pyext-d5181f5d979c1c7fc456.json",
+					"name" : "trajectory_generator__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator__rosidl_typesupport_introspection_cpp-cb783bb29eae2a7982d5.json",
+					"name" : "trajectory_generator__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_generator_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_generator_uninstall-27e8dcf31744833a8395.json",
+					"name" : "trajectory_generator_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-0464c5de3e974efb14eb.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/luca/QP-RL_ws/build/trajectory_generator",
+		"source" : "/home/luca/QP-RL_ws/src/trajectory_generator"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

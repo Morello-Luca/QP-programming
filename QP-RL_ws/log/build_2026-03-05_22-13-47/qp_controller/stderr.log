@@ -1,0 +1,942 @@
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/lin_alg.h:9[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:[m[K In function ‘[01m[Kfree_linsys_solver_pardiso[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:49:11:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   49 |           [01;36m[Kc_eprint[m[K("Error during MKL Pardiso cleanup: %d", (int)s->error);
+      |           [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:[m[K In function ‘[01m[Kinit_linsys_solver_pardiso[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:144:13:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  144 |             [01;36m[Kc_eprint[m[K("Error in forming KKT matrix");
+      |             [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:204:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  204 |         [01;36m[Kc_eprint[m[K("Error during symbolic factorization: %d", (int)s->error);
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:218:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  218 |         [01;36m[Kc_eprint[m[K("Error during numerical factorization: %d", (int)s->error);
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:[m[K In function ‘[01m[Ksolve_linsys_pardiso[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_interface.c:241:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  241 |         [01;36m[Kc_eprint[m[K("Error during linear system solution: %d", (int)s->error);
+      |         [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.h:4[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_loader.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_loader.c:[m[K In function ‘[01m[Kpardiso[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso/pardiso_loader.c:49:17:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   49 |                 [01;36m[Kc_eprint[m[K("Pardiso not loaded correctly");
+      |                 [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:[m[K In function ‘[01m[KLDL_factor[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:64:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   64 |       [01;36m[Kc_eprint[m[K("Error in KKT matrix LDL factorization when computing the elimination tree.");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:66:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   66 |         [01;36m[Kc_eprint[m[K("Matrix is not perfectly upper triangular.");
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:69:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   69 |         [01;36m[Kc_eprint[m[K("Integer overflow in L nonzero count.");
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:90:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   90 |       [01;36m[Kc_eprint[m[K("Error in KKT matrix LDL factorization when computing the nonzero elements. There are zeros in the diagonal matrix");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:96:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   96 |       [01;36m[Kc_eprint[m[K("Error in KKT matrix LDL factorization when computing the nonzero elements. The problem seems to be non-convex");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:[m[K In function ‘[01m[Kinit_linsys_solver_qdldl[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_interface.c:297:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  297 |         [01;36m[Kc_eprint[m[K("Error forming and permuting KKT matrix");
+      |         [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/lin_alg.h:9[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/lin_alg.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/lin_alg.c:[m[K In function ‘[01m[Kquad_form[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/lin_alg.c:406:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  406 |         [01;36m[Kc_eprint[m[K("quad_form matrix is not upper triangular");
+      |         [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/osqp.h:9[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:[m[K In function ‘[01m[Kvalidate_data[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:796:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  796 |     [01;36m[Kc_eprint[m[K("Missing data");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:803:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  803 |     [01;36m[Kc_eprint[m[K("Missing matrix P");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:810:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  810 |     [01;36m[Kc_eprint[m[K("Missing matrix A");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:817:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  817 |     [01;36m[Kc_eprint[m[K("Missing vector q");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:825:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  825 |     [01;36m[Kc_eprint[m[K("n must be positive and m nonnegative; n = %i, m = %i",
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:834:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  834 |     [01;36m[Kc_eprint[m[K("P does not have dimension n x n with n = %i", (int)data->n);
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:841:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  841 |     [01;36m[Kc_eprint[m[K("P is not square");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:850:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  850 |         [01;36m[Kc_eprint[m[K("P is not upper triangular");
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:860:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  860 |     [01;36m[Kc_eprint[m[K("A does not have dimension %i x %i", (int)data->m, (int)data->n);
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:869:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  869 |       [01;36m[Kc_eprint[m[K("Lower bound at index %d is greater than upper bound: %.4e > %.4e",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:[m[K In function ‘[01m[Kvalidate_settings[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:896:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  896 |     [01;36m[Kc_eprint[m[K("Missing settings!");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:903:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  903 |     [01;36m[Kc_eprint[m[K("scaling must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:910:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  910 |     [01;36m[Kc_eprint[m[K("adaptive_rho must be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:917:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  917 |     [01;36m[Kc_eprint[m[K("adaptive_rho_interval must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:925:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  925 |     [01;36m[Kc_eprint[m[K("adaptive_rho_fraction must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:933:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  933 |     [01;36m[Kc_eprint[m[K("adaptive_rho_tolerance must be >= 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:940:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  940 |     [01;36m[Kc_eprint[m[K("polish_refine_iter must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:947:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  947 |     [01;36m[Kc_eprint[m[K("rho must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:954:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  954 |     [01;36m[Kc_eprint[m[K("sigma must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:961:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  961 |     [01;36m[Kc_eprint[m[K("delta must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:968:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  968 |     [01;36m[Kc_eprint[m[K("max_iter must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:975:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  975 |     [01;36m[Kc_eprint[m[K("eps_abs must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:982:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  982 |     [01;36m[Kc_eprint[m[K("eps_rel must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:990:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  990 |     [01;36m[Kc_eprint[m[K("at least one of eps_abs and eps_rel must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:997:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  997 |     [01;36m[Kc_eprint[m[K("eps_prim_inf must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1004:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1004 |     [01;36m[Kc_eprint[m[K("eps_dual_inf must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1012:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1012 |     [01;36m[Kc_eprint[m[K("alpha must be strictly between 0 and 2");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1019:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1019 |     [01;36m[Kc_eprint[m[K("linsys_solver not recognized");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1027:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1027 |     [01;36m[Kc_eprint[m[K("verbose must be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1035:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1035 |     [01;36m[Kc_eprint[m[K("scaled_termination must be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1042:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1042 |     [01;36m[Kc_eprint[m[K("check_termination must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1050:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1050 |     [01;36m[Kc_eprint[m[K("warm_start must be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1058:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1058 |     [01;36m[Kc_eprint[m[K("time_limit must be nonnegative\n");
+      |     [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/osqp.h:9[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:[m[K In function ‘[01m[Kvalidate_data[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:796:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  796 |     [01;36m[Kc_eprint[m[K("Missing data");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:803:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  803 |     [01;36m[Kc_eprint[m[K("Missing matrix P");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:810:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  810 |     [01;36m[Kc_eprint[m[K("Missing matrix A");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:817:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  817 |     [01;36m[Kc_eprint[m[K("Missing vector q");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:825:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  825 |     [01;36m[Kc_eprint[m[K("n must be positive and m nonnegative; n = %i, m = %i",
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:834:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  834 |     [01;36m[Kc_eprint[m[K("P does not have dimension n x n with n = %i", (int)data->n);
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:841:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  841 |     [01;36m[Kc_eprint[m[K("P is not square");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:850:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  850 |         [01;36m[Kc_eprint[m[K("P is not upper triangular");
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:860:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  860 |     [01;36m[Kc_eprint[m[K("A does not have dimension %i x %i", (int)data->m, (int)data->n);
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:869:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  869 |       [01;36m[Kc_eprint[m[K("Lower bound at index %d is greater than upper bound: %.4e > %.4e",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:[m[K In function ‘[01m[Kvalidate_settings[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:896:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  896 |     [01;36m[Kc_eprint[m[K("Missing settings!");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:903:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  903 |     [01;36m[Kc_eprint[m[K("scaling must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:910:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  910 |     [01;36m[Kc_eprint[m[K("adaptive_rho must be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:917:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  917 |     [01;36m[Kc_eprint[m[K("adaptive_rho_interval must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:925:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  925 |     [01;36m[Kc_eprint[m[K("adaptive_rho_fraction must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:933:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  933 |     [01;36m[Kc_eprint[m[K("adaptive_rho_tolerance must be >= 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:940:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  940 |     [01;36m[Kc_eprint[m[K("polish_refine_iter must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:947:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  947 |     [01;36m[Kc_eprint[m[K("rho must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:954:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  954 |     [01;36m[Kc_eprint[m[K("sigma must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:961:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  961 |     [01;36m[Kc_eprint[m[K("delta must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:968:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  968 |     [01;36m[Kc_eprint[m[K("max_iter must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:975:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  975 |     [01;36m[Kc_eprint[m[K("eps_abs must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:982:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  982 |     [01;36m[Kc_eprint[m[K("eps_rel must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:990:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  990 |     [01;36m[Kc_eprint[m[K("at least one of eps_abs and eps_rel must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:997:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  997 |     [01;36m[Kc_eprint[m[K("eps_prim_inf must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1004:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1004 |     [01;36m[Kc_eprint[m[K("eps_dual_inf must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1012:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1012 |     [01;36m[Kc_eprint[m[K("alpha must be strictly between 0 and 2");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1019:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1019 |     [01;36m[Kc_eprint[m[K("linsys_solver not recognized");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1027:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1027 |     [01;36m[Kc_eprint[m[K("verbose must be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1035:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1035 |     [01;36m[Kc_eprint[m[K("scaled_termination must be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1042:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1042 |     [01;36m[Kc_eprint[m[K("check_termination must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1050:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1050 |     [01;36m[Kc_eprint[m[K("warm_start must be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/auxil.c:1058:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1058 |     [01;36m[Kc_eprint[m[K("time_limit must be nonnegative\n");
+      |     [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/lin_alg.h:9[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/lin_alg.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/lin_alg.c:[m[K In function ‘[01m[Kquad_form[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/lin_alg.c:406:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  406 |         [01;36m[Kc_eprint[m[K("quad_form matrix is not upper triangular");
+      |         [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/osqp.h:9[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_solve[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:524:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  524 |         [01;36m[Kc_eprint[m[K("Failed rho update");
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_bounds[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:817:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  817 |       [01;36m[Kc_eprint[m[K("lower bound must be lower than or equal to upper bound");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_lower_bound[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:874:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  874 |       [01;36m[Kc_eprint[m[K("upper bound must be greater than or equal to lower bound");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_upper_bound[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:921:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  921 |       [01;36m[Kc_eprint[m[K("lower bound must be lower than or equal to upper bound");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_P[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1038:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1038 |       [01;36m[Kc_eprint[m[K("new number of elements (%i) greater than elements in P (%i)",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1080:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1080 |     [01;36m[Kc_eprint[m[K("new KKT matrix is not quasidefinite");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_A[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1118:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1118 |       [01;36m[Kc_eprint[m[K("new number of elements (%i) greater than elements in A (%i)",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1159:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1159 |     [01;36m[Kc_eprint[m[K("new KKT matrix is not quasidefinite");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_P_A[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1202:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1202 |       [01;36m[Kc_eprint[m[K("new number of elements (%i) greater than elements in P (%i)",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1216:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1216 |       [01;36m[Kc_eprint[m[K("new number of elements (%i) greater than elements in A (%i)",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1270:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1270 |     [01;36m[Kc_eprint[m[K("new KKT matrix is not quasidefinite");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_rho[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1290:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1290 |     [01;36m[Kc_eprint[m[K("rho must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_max_iter[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1347:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1347 |     [01;36m[Kc_eprint[m[K("max_iter must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_eps_abs[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1366:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1366 |     [01;36m[Kc_eprint[m[K("eps_abs must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_eps_rel[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1385:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1385 |     [01;36m[Kc_eprint[m[K("eps_rel must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_eps_prim_inf[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1404:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1404 |     [01;36m[Kc_eprint[m[K("eps_prim_inf must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_eps_dual_inf[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1423:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1423 |     [01;36m[Kc_eprint[m[K("eps_dual_inf must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_alpha[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1443:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1443 |     [01;36m[Kc_eprint[m[K("alpha must be between 0 and 2");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_warm_start[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1462:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1462 |     [01;36m[Kc_eprint[m[K("warm_start should be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_scaled_termination[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1481:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1481 |     [01;36m[Kc_eprint[m[K("scaled_termination should be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_check_termination[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1500:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1500 |     [01;36m[Kc_eprint[m[K("check_termination should be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_delta[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1521:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1521 |     [01;36m[Kc_eprint[m[K("delta must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_polish[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1540:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1540 |     [01;36m[Kc_eprint[m[K("polish should be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_polish_refine_iter[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1565:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1565 |     [01;36m[Kc_eprint[m[K("polish_refine_iter must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_verbose[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1584:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1584 |     [01;36m[Kc_eprint[m[K("verbose should be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/osqp.h:9[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_solve[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:524:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  524 |         [01;36m[Kc_eprint[m[K("Failed rho update");
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_bounds[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:817:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  817 |       [01;36m[Kc_eprint[m[K("lower bound must be lower than or equal to upper bound");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_lower_bound[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:874:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  874 |       [01;36m[Kc_eprint[m[K("upper bound must be greater than or equal to lower bound");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_upper_bound[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:921:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  921 |       [01;36m[Kc_eprint[m[K("lower bound must be lower than or equal to upper bound");
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_P[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1038:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1038 |       [01;36m[Kc_eprint[m[K("new number of elements (%i) greater than elements in P (%i)",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1080:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1080 |     [01;36m[Kc_eprint[m[K("new KKT matrix is not quasidefinite");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_A[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1118:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1118 |       [01;36m[Kc_eprint[m[K("new number of elements (%i) greater than elements in A (%i)",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1159:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1159 |     [01;36m[Kc_eprint[m[K("new KKT matrix is not quasidefinite");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_P_A[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1202:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1202 |       [01;36m[Kc_eprint[m[K("new number of elements (%i) greater than elements in P (%i)",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1216:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1216 |       [01;36m[Kc_eprint[m[K("new number of elements (%i) greater than elements in A (%i)",
+      |       [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1270:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1270 |     [01;36m[Kc_eprint[m[K("new KKT matrix is not quasidefinite");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_rho[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1290:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1290 |     [01;36m[Kc_eprint[m[K("rho must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_max_iter[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1347:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1347 |     [01;36m[Kc_eprint[m[K("max_iter must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_eps_abs[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1366:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1366 |     [01;36m[Kc_eprint[m[K("eps_abs must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_eps_rel[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1385:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1385 |     [01;36m[Kc_eprint[m[K("eps_rel must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_eps_prim_inf[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1404:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1404 |     [01;36m[Kc_eprint[m[K("eps_prim_inf must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_eps_dual_inf[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1423:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1423 |     [01;36m[Kc_eprint[m[K("eps_dual_inf must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_alpha[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1443:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1443 |     [01;36m[Kc_eprint[m[K("alpha must be between 0 and 2");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_warm_start[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1462:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1462 |     [01;36m[Kc_eprint[m[K("warm_start should be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_scaled_termination[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1481:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1481 |     [01;36m[Kc_eprint[m[K("scaled_termination should be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_check_termination[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1500:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1500 |     [01;36m[Kc_eprint[m[K("check_termination should be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_delta[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1521:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1521 |     [01;36m[Kc_eprint[m[K("delta must be positive");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_polish[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1540:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1540 |     [01;36m[Kc_eprint[m[K("polish should be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_polish_refine_iter[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1565:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1565 |     [01;36m[Kc_eprint[m[K("polish_refine_iter must be nonnegative");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:[m[K In function ‘[01m[Kosqp_update_verbose[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/osqp.c:1584:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+ 1584 |     [01;36m[Kc_eprint[m[K("verbose should be either 0 or 1");
+      |     [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/cs.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/cs.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/cs.c:[m[K In function ‘[01m[Kcsc_to_triu[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/cs.c:251:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  251 |     [01;36m[Kc_eprint[m[K("Matrix M not square");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/cs.c:279:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  279 |     [01;36m[Kc_eprint[m[K("Upper triangular matrix extraction failed (out of memory)");
+      |     [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/types.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/cs.h:8[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/cs.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/cs.c:[m[K In function ‘[01m[Kcsc_to_triu[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/cs.c:251:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  251 |     [01;36m[Kc_eprint[m[K("Matrix M not square");
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src/cs.c:279:5:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  279 |     [01;36m[Kc_eprint[m[K("Upper triangular matrix extraction failed (out of memory)");
+      |     [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.h:4[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:[m[K In function ‘[01m[Klh_load_lib[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:12:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   12 |         [01;36m[Kc_eprint[m[K("no library name given");
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:29:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   29 |         [01;36m[Kc_eprint[m[K("Error while loading dynamic library %s: %s", libName, dlerror());
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:[m[K In function ‘[01m[Klh_load_sym[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:145:13:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  145 |             [01;36m[Kc_eprint[m[K("Cannot find symbol %s in dynamic library, error = %s",
+      |             [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.h:4[m[K,
+                 from [01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:1[m[K:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:[m[K In function ‘[01m[Klh_load_lib[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:12:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   12 |         [01;36m[Kc_eprint[m[K("no library name given");
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:29:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+   29 |         [01;36m[Kc_eprint[m[K("Error while loading dynamic library %s: %s", libName, dlerror());
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:[m[K In function ‘[01m[Klh_load_sym[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include/glob_opts.h:156:51:[m[K [01;35m[Kwarning: [m[KISO C does not support ‘[01m[K__FUNCTION__[m[K’ predefined identifier [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  156 | #   define c_eprint(...) c_print("ERROR in %s: ", [01;35m[K__FUNCTION__[m[K); \
+      |                                                   [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/lib_handler.c:145:13:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[Kc_eprint[m[K’
+  145 |             [01;36m[Kc_eprint[m[K("Cannot find symbol %s in dynamic library, error = %s",
+      |             [01;36m[K^~~~~~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/examples/osqp_demo.c:[m[K In function ‘[01m[Kmain[m[K’:
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/examples/osqp_demo.c:4:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    4 | int main([01;35m[Kint argc[m[K, char **argv) {
+      |          [01;35m[K~~~~^~~~[m[K
+[01m[K/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/examples/osqp_demo.c:4:27:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    4 | int main(int argc, [01;35m[Kchar **argv[m[K) {
+      |                    [01;35m[K~~~~~~~^~~~[m[K

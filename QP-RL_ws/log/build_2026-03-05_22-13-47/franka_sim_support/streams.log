@@ -1,0 +1,71 @@
+[0.042s] Invoking command in '/home/luca/QP-RL_ws/build/franka_sim_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/luca/QP-RL_ws/src/franka_sim_support -DCMAKE_INSTALL_PREFIX=/home/luca/QP-RL_ws/install/franka_sim_support
+[0.204s] -- The C compiler identification is GNU 11.4.0
+[0.346s] -- The CXX compiler identification is GNU 11.4.0
+[0.367s] -- Detecting C compiler ABI info
+[0.557s] -- Detecting C compiler ABI info - done
+[0.583s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.584s] -- Detecting C compile features
+[0.586s] -- Detecting C compile features - done
+[0.594s] -- Detecting CXX compiler ABI info
+[0.818s] -- Detecting CXX compiler ABI info - done
+[0.848s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.848s] -- Detecting CXX compile features
+[0.848s] -- Detecting CXX compile features - done
+[0.867s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.309s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.703s] -- Configuring done
+[1.708s] -- Generating done
+[1.712s] -- Build files have been written to: /home/luca/QP-RL_ws/build/franka_sim_support
+[1.719s] Invoked command in '/home/luca/QP-RL_ws/build/franka_sim_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/luca/QP-RL_ws/src/franka_sim_support -DCMAKE_INSTALL_PREFIX=/home/luca/QP-RL_ws/install/franka_sim_support
+[1.722s] Invoking command in '/home/luca/QP-RL_ws/build/franka_sim_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/luca/QP-RL_ws/build/franka_sim_support -- -j4 -l4
+[1.798s] Invoked command in '/home/luca/QP-RL_ws/build/franka_sim_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/luca/QP-RL_ws/build/franka_sim_support -- -j4 -l4
+[1.817s] Invoking command in '/home/luca/QP-RL_ws/build/franka_sim_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/luca/QP-RL_ws/build/franka_sim_support
+[1.831s] -- Install configuration: ""
+[1.832s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/urdf
+[1.833s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/urdf/franka.urdf
+[1.833s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/urdf/franka_ros2.urdf.xacro
+[1.834s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/config
+[1.834s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/config/franka_controllers.yaml
+[1.835s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes
+[1.836s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision
+[1.836s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/finger.stl
+[1.836s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link2.stl
+[1.837s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link7.stl
+[1.837s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link6.stl
+[1.837s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/hand.stl
+[1.838s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link1.stl
+[1.838s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link0.stl
+[1.839s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link4.stl
+[1.839s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link5.stl
+[1.839s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link3.stl
+[1.840s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual
+[1.840s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/finger.dae
+[1.841s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link3.dae
+[1.846s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link4.dae
+[1.851s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link5.dae
+[1.857s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link7.dae
+[1.861s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link1.dae
+[1.866s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link6.dae
+[1.873s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link0.dae
+[1.880s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/hand.dae
+[1.882s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link2.dae
+[1.886s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/launch
+[1.887s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/launch/gazebo.launch.py
+[1.887s] -- Up-to-date: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/config
+[1.887s] -- Up-to-date: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/config/franka_controllers.yaml
+[1.888s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/ament_index/resource_index/package_run_dependencies/franka_sim_support
+[1.888s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/ament_index/resource_index/parent_prefix_path/franka_sim_support
+[1.888s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/environment/ament_prefix_path.sh
+[1.889s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/environment/ament_prefix_path.dsv
+[1.889s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/environment/path.sh
+[1.889s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/environment/path.dsv
+[1.890s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/local_setup.bash
+[1.890s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/local_setup.sh
+[1.890s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/local_setup.zsh
+[1.891s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/local_setup.dsv
+[1.891s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/package.dsv
+[1.891s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/ament_index/resource_index/packages/franka_sim_support
+[1.892s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/cmake/franka_sim_supportConfig.cmake
+[1.892s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/cmake/franka_sim_supportConfig-version.cmake
+[1.892s] -- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/package.xml
+[1.896s] Invoked command in '/home/luca/QP-RL_ws/build/franka_sim_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/luca/QP-RL_ws/build/franka_sim_support

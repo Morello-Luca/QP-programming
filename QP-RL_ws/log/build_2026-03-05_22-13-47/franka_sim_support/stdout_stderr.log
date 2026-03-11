@@ -1,0 +1,65 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/luca/QP-RL_ws/build/franka_sim_support
+-- Install configuration: ""
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/urdf
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/urdf/franka.urdf
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/urdf/franka_ros2.urdf.xacro
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/config
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/config/franka_controllers.yaml
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/finger.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link2.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link7.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link6.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/hand.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link1.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link0.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link4.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link5.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/collision/link3.stl
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/finger.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link3.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link4.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link5.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link7.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link1.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link6.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link0.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/hand.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/meshes/visual/link2.dae
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/launch
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/launch/gazebo.launch.py
+-- Up-to-date: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/config
+-- Up-to-date: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/config/franka_controllers.yaml
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/ament_index/resource_index/package_run_dependencies/franka_sim_support
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/ament_index/resource_index/parent_prefix_path/franka_sim_support
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/environment/ament_prefix_path.sh
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/environment/ament_prefix_path.dsv
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/environment/path.sh
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/environment/path.dsv
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/local_setup.bash
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/local_setup.sh
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/local_setup.zsh
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/local_setup.dsv
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/package.dsv
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/ament_index/resource_index/packages/franka_sim_support
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/cmake/franka_sim_supportConfig.cmake
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/cmake/franka_sim_supportConfig-version.cmake
+-- Installing: /home/luca/QP-RL_ws/install/franka_sim_support/share/franka_sim_support/package.xml

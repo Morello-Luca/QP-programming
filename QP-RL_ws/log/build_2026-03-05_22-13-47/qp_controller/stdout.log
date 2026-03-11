@@ -1,0 +1,160 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- OSQP non trovato, scaricamento...
+-- We are on a Linux system
+-- Embedded is OFF
+-- Printing is ON
+-- Profiling is ON
+-- User interrupt is ON
+-- Floats are OFF
+-- Long integers (64bit) are ON
+-- Code coverage is OFF
+-- MKL Pardiso: ON
+-- Floats are OFF
+-- Long integers (64bit) are ON
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/luca/QP-RL_ws/build/qp_controller
+[  1%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources/CMakeFiles/qdldlstatic.dir/src/qdldl.c.o[0m
+[  5%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_1.c.o[0m
+[  5%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources/CMakeFiles/qdldlobject.dir/src/qdldl.c.o[0m
+[  7%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/CMakeFiles/linsys_pardiso.dir/pardiso/pardiso_interface.c.o[0m
+[  8%] [32m[1mLinking C static library out/libqdldl.a[0m
+[  8%] Built target qdldlobject
+[ 10%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_2.c.o[0m
+[ 12%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_aat.c.o[0m
+[ 14%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/CMakeFiles/linsys_pardiso.dir/pardiso/pardiso_loader.c.o[0m
+[ 14%] Built target qdldlstatic
+[ 16%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_control.c.o[0m
+[ 17%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources/CMakeFiles/qdldl.dir/src/qdldl.c.o[0m
+[ 17%] Built target linsys_pardiso
+[ 19%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_defaults.c.o[0m
+[ 21%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_info.c.o[0m
+[ 23%] [32m[1mLinking C shared library out/libqdldl.so[0m
+[ 25%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_order.c.o[0m
+[ 26%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources/CMakeFiles/qdldl_example.dir/examples/example.c.o[0m
+[ 26%] Built target qdldl
+[ 28%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_postorder.c.o[0m
+[ 30%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_post_tree.c.o[0m
+[ 32%] [32m[1mLinking C executable out/qdldl_example[0m
+[ 33%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_preprocess.c.o[0m
+[ 35%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/SuiteSparse_config.c.o[0m
+[ 37%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/amd/src/amd_valid.c.o[0m
+[ 37%] Built target qdldl_example
+[ 39%] [32mBuilding C object _deps/osqp-build/lin_sys/direct/qdldl/CMakeFiles/linsys_qdldl.dir/qdldl_interface.c.o[0m
+[ 39%] Built target linsys_qdldl
+[ 41%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/lin_alg.c.o[0m
+[ 42%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/auxil.c.o[0m
+[ 44%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/auxil.c.o[0m
+[ 46%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/error.c.o[0m
+[ 48%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/error.c.o[0m
+[ 50%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/lin_alg.c.o[0m
+[ 51%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/osqp.c.o[0m
+[ 53%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/proj.c.o[0m
+[ 55%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/osqp.c.o[0m
+[ 57%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/scaling.c.o[0m
+[ 58%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/util.c.o[0m
+[ 60%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/kkt.c.o[0m
+[ 62%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/proj.c.o[0m
+[ 64%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/cs.c.o[0m
+[ 66%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/polish.c.o[0m
+[ 67%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/scaling.c.o[0m
+[ 69%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/util.c.o[0m
+[ 71%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/lin_sys.c.o[0m
+[ 73%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/kkt.c.o[0m
+[ 75%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/cs.c.o[0m
+[ 76%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/src/ctrlc.c.o[0m
+[ 78%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqpstatic.dir/lin_sys/lib_handler.c.o[0m
+[ 80%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/polish.c.o[0m
+[ 82%] [32m[1mLinking C static library out/libosqp.a[0m
+[ 83%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/lin_sys.c.o[0m
+[ 83%] Built target osqpstatic
+[ 85%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/src/ctrlc.c.o[0m
+[ 87%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp.dir/lin_sys/lib_handler.c.o[0m
+[ 89%] [32mBuilding CXX object CMakeFiles/qp_RealTimeExampleController.dir/src/qp_RealTimeExampleController.cpp.o[0m
+[ 91%] [32mBuilding C object _deps/osqp-build/CMakeFiles/osqp_demo.dir/examples/osqp_demo.c.o[0m
+[ 92%] [32mBuilding CXX object CMakeFiles/qp_test.dir/src/qp_test.cpp.o[0m
+[ 94%] [32m[1mLinking C shared library out/libosqp.so[0m
+[ 96%] [32m[1mLinking C executable out/osqp_demo[0m
+[ 96%] Built target osqp
+[ 96%] Built target osqp_demo
+[ 98%] [32m[1mLinking CXX executable qp_test[0m
+[ 98%] Built target qp_test
+[100%] [32m[1mLinking CXX executable qp_RealTimeExampleController[0m
+[100%] Built target qp_RealTimeExampleController
+-- Install configuration: ""
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/qp_controller/qp_RealTimeExampleController
+-- Set runtime path of "/home/luca/QP-RL_ws/install/qp_controller/lib/qp_controller/qp_RealTimeExampleController" to ""
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/qp_controller/qp_test
+-- Set runtime path of "/home/luca/QP-RL_ws/install/qp_controller/lib/qp_controller/qp_test" to ""
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/ament_index/resource_index/package_run_dependencies/qp_controller
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/ament_index/resource_index/parent_prefix_path/qp_controller
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/environment/ament_prefix_path.sh
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/environment/ament_prefix_path.dsv
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/environment/path.sh
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/environment/path.dsv
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/local_setup.bash
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/local_setup.sh
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/local_setup.zsh
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/local_setup.dsv
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/package.dsv
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/ament_index/resource_index/packages/qp_controller
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/cmake/qp_controllerConfig.cmake
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/cmake/qp_controllerConfig-version.cmake
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/share/qp_controller/package.xml
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/libosqp.a
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/version.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/auxil.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/constants.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/error.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/glob_opts.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/lin_alg.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/osqp.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/osqp_configure.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/proj.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/scaling.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/types.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/util.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/cs.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/polish.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/lin_sys.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/osqp/ctrlc.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/libosqp.so
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/cmake/osqp/osqp-targets.cmake
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/cmake/osqp/osqp-targets-noconfig.cmake
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/cmake/osqp/osqp-config.cmake
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/libqdldl.a
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/qdldl/qdldl.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/include/qdldl/qdldl_types.h
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/libqdldl.so
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/cmake/qdldl/qdldl-targets.cmake
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/cmake/qdldl/qdldl-targets-noconfig.cmake
+-- Installing: /home/luca/QP-RL_ws/install/qp_controller/lib/cmake/qdldl/qdldl-config.cmake

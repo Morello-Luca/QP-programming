@@ -1,0 +1,124 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_sources/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 117,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 126,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 140,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 169,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 174,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"_deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources/out/libqdldl.a"
+			],
+			"targetId" : "qdldlstatic::@b795b33971f02fbc5b9c",
+			"targetIndex" : 8,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "include/qdldl",
+			"paths" : 
+			[
+				"/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_sources/include/qdldl.h",
+				"/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_sources/include/qdldl_types.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"_deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources/out/libqdldl.so"
+			],
+			"targetId" : "qdldl::@b795b33971f02fbc5b9c",
+			"targetIndex" : 5,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 4,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/qdldl",
+			"exportName" : "qdldl",
+			"exportTargets" : 
+			[
+				{
+					"id" : "qdldlstatic::@b795b33971f02fbc5b9c",
+					"index" : 8
+				},
+				{
+					"id" : "qdldl::@b795b33971f02fbc5b9c",
+					"index" : 5
+				}
+			],
+			"paths" : 
+			[
+				"_deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources/CMakeFiles/Export/lib/cmake/qdldl/qdldl-targets.cmake"
+			],
+			"type" : "export"
+		},
+		{
+			"backtrace" : 5,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/qdldl",
+			"paths" : 
+			[
+				"/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources/qdldl-config.cmake"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "_deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources",
+		"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_sources"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/osqp-build/include",
+		"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include"
+	}
+}

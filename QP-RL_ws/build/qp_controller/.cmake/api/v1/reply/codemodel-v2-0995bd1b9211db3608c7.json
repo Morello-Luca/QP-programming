@@ -1,0 +1,333 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-a6209ea2c7b95c2eeaf6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						9,
+						10,
+						11
+					]
+				},
+				{
+					"build" : "_deps/osqp-build",
+					"childIndexes" : 
+					[
+						2,
+						3,
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.osqp-build-d10d0644723aff99d68c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"build" : "_deps/osqp-build/src",
+					"jsonFile" : "directory-_deps.osqp-build.src-66e72aed69e234970d6f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/src"
+				},
+				{
+					"build" : "_deps/osqp-build/include",
+					"jsonFile" : "directory-_deps.osqp-build.include-94dcff4e5a8a81ccb4e6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/include"
+				},
+				{
+					"build" : "_deps/osqp-build/lin_sys",
+					"childIndexes" : 
+					[
+						5
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.osqp-build.lin_sys-3363a1d79b4e8883e1ed.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys"
+				},
+				{
+					"build" : "_deps/osqp-build/lin_sys/direct",
+					"childIndexes" : 
+					[
+						6,
+						8
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.osqp-build.lin_sys.direct-130e78c803be8bcfb0cd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.2"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "_deps/osqp-build/lin_sys/direct/qdldl",
+					"childIndexes" : 
+					[
+						7
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.osqp-build.lin_sys.direct.qdldl-272f4d836bac9ac152c3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.2"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 1,
+					"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "_deps/osqp-build/lin_sys/direct/qdldl/qdldl_sources",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.osqp-build.lin_sys.direct.qdldl.qdldl_sources-cf1b1a10aa97890e5ce9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.2"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 2,
+					"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/qdldl/qdldl_sources",
+					"targetIndexes" : 
+					[
+						5,
+						6,
+						7,
+						8,
+						12
+					]
+				},
+				{
+					"build" : "_deps/osqp-build/lin_sys/direct/pardiso",
+					"jsonFile" : "directory-_deps.osqp-build.lin_sys.direct.pardiso-660d5d170ec67e807e5e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.2"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 1,
+					"source" : "/home/luca/QP-RL_ws/build/qp_controller/_deps/osqp-src/lin_sys/direct/pardiso"
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "qp_controller",
+					"targetIndexes" : 
+					[
+						9,
+						10,
+						11
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						8
+					],
+					"name" : "osqp",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						7
+					],
+					"name" : "qdldl",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						5,
+						6,
+						7,
+						8,
+						12
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 5,
+					"id" : "linsys_pardiso::@b8d93b7182d6f0541aae",
+					"jsonFile" : "target-linsys_pardiso-60f9ce963e053e65d218.json",
+					"name" : "linsys_pardiso",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "linsys_qdldl::@9ddc4b21bee7ebeb4830",
+					"jsonFile" : "target-linsys_qdldl-956dd44f1c66bc6d3e6d.json",
+					"name" : "linsys_qdldl",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "osqp::@c7bcff48085e607f36b6",
+					"jsonFile" : "target-osqp-a5716e40cc14fe75728c.json",
+					"name" : "osqp",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "osqp_demo::@c7bcff48085e607f36b6",
+					"jsonFile" : "target-osqp_demo-89e6abd4594bc52a8b4e.json",
+					"name" : "osqp_demo",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "osqpstatic::@c7bcff48085e607f36b6",
+					"jsonFile" : "target-osqpstatic-528e7768fab7bc50d57b.json",
+					"name" : "osqpstatic",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "qdldl::@b795b33971f02fbc5b9c",
+					"jsonFile" : "target-qdldl-7fbce2d047dab0b28b84.json",
+					"name" : "qdldl",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "qdldl_example::@b795b33971f02fbc5b9c",
+					"jsonFile" : "target-qdldl_example-91c27f2df7047a85314b.json",
+					"name" : "qdldl_example",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "qdldlobject::@b795b33971f02fbc5b9c",
+					"jsonFile" : "target-qdldlobject-387ce8c21a8f5effb6e6.json",
+					"name" : "qdldlobject",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "qdldlstatic::@b795b33971f02fbc5b9c",
+					"jsonFile" : "target-qdldlstatic-aeec4748c902ddde5cba.json",
+					"name" : "qdldlstatic",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qp_RealTimeExampleController::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qp_RealTimeExampleController-2c4c79acd75e9f38e6a2.json",
+					"name" : "qp_RealTimeExampleController",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qp_controller_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qp_controller_uninstall-65beaf78046b8d2c6d1d.json",
+					"name" : "qp_controller_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qp_test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qp_test-23501be2e289b64974da.json",
+					"name" : "qp_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "uninstall::@b795b33971f02fbc5b9c",
+					"jsonFile" : "target-uninstall-d74228d4b1fb236a063c.json",
+					"name" : "uninstall",
+					"projectIndex" : 2
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/luca/QP-RL_ws/build/qp_controller",
+		"source" : "/home/luca/QP-RL_ws/src/qp_controller"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

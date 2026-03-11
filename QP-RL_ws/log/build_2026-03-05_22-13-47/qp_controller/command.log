@@ -1,0 +1,6 @@
+Invoking command in '/home/luca/QP-RL_ws/build/qp_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/luca/QP-RL_ws/src/qp_controller -DCMAKE_INSTALL_PREFIX=/home/luca/QP-RL_ws/install/qp_controller
+Invoked command in '/home/luca/QP-RL_ws/build/qp_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/luca/QP-RL_ws/src/qp_controller -DCMAKE_INSTALL_PREFIX=/home/luca/QP-RL_ws/install/qp_controller
+Invoking command in '/home/luca/QP-RL_ws/build/qp_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/luca/QP-RL_ws/build/qp_controller -- -j4 -l4
+Invoked command in '/home/luca/QP-RL_ws/build/qp_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/luca/QP-RL_ws/build/qp_controller -- -j4 -l4
+Invoking command in '/home/luca/QP-RL_ws/build/qp_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/luca/QP-RL_ws/build/qp_controller
+Invoked command in '/home/luca/QP-RL_ws/build/qp_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/luca/QP-RL_ws/build/qp_controller

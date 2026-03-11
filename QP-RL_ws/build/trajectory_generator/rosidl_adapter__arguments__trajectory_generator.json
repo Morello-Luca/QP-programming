@@ -1,0 +1,6 @@
+{
+  "package_name": "trajectory_generator",
+  "non_idl_tuples": [
+    "/home/luca/QP-RL_ws/src/trajectory_generator:msg/CartesianState.msg"
+  ]
+}

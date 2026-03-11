@@ -1,0 +1,6 @@
+Invoking command in '/home/luca/QP-RL_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/luca/QP-RL_ws/src/trajectory_generator -DCMAKE_INSTALL_PREFIX=/home/luca/QP-RL_ws/install/trajectory_generator
+Invoked command in '/home/luca/QP-RL_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/luca/QP-RL_ws/src/trajectory_generator -DCMAKE_INSTALL_PREFIX=/home/luca/QP-RL_ws/install/trajectory_generator
+Invoking command in '/home/luca/QP-RL_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/luca/QP-RL_ws/build/trajectory_generator -- -j4 -l4
+Invoked command in '/home/luca/QP-RL_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/luca/QP-RL_ws/build/trajectory_generator -- -j4 -l4
+Invoking command in '/home/luca/QP-RL_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/luca/QP-RL_ws/build/trajectory_generator
+Invoked command in '/home/luca/QP-RL_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/luca/QP-RL_ws/build/trajectory_generator

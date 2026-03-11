@@ -1,0 +1,2 @@
+sudo apt update
+sudo apt install --reinstall ros-humble-rosidl-default-generators ros-humble-rosidl-default-runtime

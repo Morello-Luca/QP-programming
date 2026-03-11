@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="franka_fr3">
+  
+  <!-- Argomento per ricevere il percorso del config file -->
+  <xacro:arg name="config_file" default=""/>
+
+  <!-- Includiamo il file fisico originale -->
+  <xacro:include filename="$(find franka_sim_support)/urdf/franka.urdf"/>
+
+  <!-- FIX: Aggiungiamo un link 'world' e un giunto fisso per evitare warning KDL e ancorare il robot -->
+  <link name="world"/>
+  <joint name="world_to_robot" type="fixed">
+    <parent link="world"/>
+    <child link="panda_link0"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Plugin per Gazebo Ignition -->
+  <gazebo>
+    <plugin filename="libgazebo_ros2_control.so" name="gazebo_ros2_control">
+      <robot_param>robot_description</robot_param>
+      <robot_param_node>robot_state_publisher</robot_param_node>
+      <parameters>$(arg config_file)</parameters>
+    </plugin>
+  </gazebo>
+
+  <!-- Colori per Gazebo -->
+  <gazebo reference="panda_link0"><material>Gazebo/Grey</material></gazebo>
+  <gazebo reference="panda_link1"><material>Gazebo/White</material></gazebo>
+  <gazebo reference="panda_link2"><material>Gazebo/White</material></gazebo>
+  <gazebo reference="panda_link3"><material>Gazebo/White</material></gazebo>
+  <gazebo reference="panda_link4"><material>Gazebo/White</material></gazebo>
+  <gazebo reference="panda_link5"><material>Gazebo/White</material></gazebo>
+  <gazebo reference="panda_link6"><material>Gazebo/White</material></gazebo>
+  <gazebo reference="panda_link7"><material>Gazebo/White</material></gazebo>
+  <gazebo reference="panda_hand"><material>Gazebo/Grey</material></gazebo>
+
+  <!-- Configurazione ROS2 Control -->
+  <ros2_control name="FrankaSim" type="system">
+    <hardware>
+      <plugin>ign_ros2_control/IgnitionSystem</plugin>
+    </hardware>
+    
+    <joint name="panda_joint1">
+      <command_interface name="effort"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="panda_joint2">
+      <command_interface name="effort"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="panda_joint3">
+      <command_interface name="effort"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="panda_joint4">
+      <command_interface name="effort"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="panda_joint5">
+      <command_interface name="effort"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="panda_joint6">
+      <command_interface name="effort"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    <joint name="panda_joint7">
+      <command_interface name="effort"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+  </ros2_control>
+
+</robot>
